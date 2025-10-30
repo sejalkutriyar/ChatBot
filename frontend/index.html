@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Assistive Chatbot for Education</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230d6efd'/%3E%3Ctext x='8' y='11' font-size='9' text-anchor='middle' fill='white' font-family='Arial, sans-serif'%3ESA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="app-title">Smart Assistive Chatbot</h1>
+    <p id="app-desc">Accessible study assistant with text and voice.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="input-label">
+      <h2 id="input-label">Your request</h2>
+      <label for="user-input" class="visually-hidden">Type your request</label>
+      <textarea id="user-input" rows="4" aria-describedby="input-help" placeholder="Ask about schedules, create a summary, generate a quiz, convert to audio or Braille..."></textarea>
+      <div id="input-help" class="help">Tip: Try "Summarize my notes and quiz me"</div>
+      <div class="controls">
+        <button id="btn-send">Send</button>
+        <button id="btn-voice" aria-pressed="false" aria-label="Start voice input">🎙️ Voice</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="notes-label">
+      <h2 id="notes-label">Notes</h2>
+      <label for="notes" class="visually-hidden">Paste notes</label>
+      <textarea id="notes" rows="8" placeholder="Paste your notes here..."></textarea>
+      <div class="controls">
+        <button id="btn-summarize">Summarize</button>
+        <button id="btn-quiz">Generate Quiz</button>
+        <button id="btn-audio">Convert to Audio</button>
+        <button id="btn-braille">Convert to Braille</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="output-label">
+      <h2 id="output-label">Output</h2>
+      <div id="output" role="region" aria-live="polite" aria-atomic="false"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>WCAG-friendly: keyboard accessible, ARIA live regions, voice optional.</small>
+  </footer>
+
+  <script src="/script.js" defer></script>
+  <noscript>Enable JavaScript for full functionality.</noscript>
+</body>
+<!-- Accessibility notes: keyboard focus order follows DOM; labels provided; ARIA live for results; voice optional. -->
+</html>
+
+
